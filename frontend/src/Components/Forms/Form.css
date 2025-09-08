@@ -1,0 +1,124 @@
+/* ------------------ FORM SECTION ------------------ */
+.form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f0f0f0; /* page background */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ------------------ FORM CONTAINER ------------------ */
+.feedback-form {
+  background: rgb(30, 30, 30); /* dark form background */
+  color: #fff;
+  padding: 40px 35px; /* original size */
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 600px; /* keep original width */
+  min-height: 500px; /* keep original height */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: relative;
+}
+
+/* ------------------ FORM HEADING ------------------ */
+.feedback-form h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b, #ff9966);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientShift 4s ease infinite alternate;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* ------------------ INPUTS & TEXTAREA ------------------ */
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 18px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  background: #444;
+  color: #fff;
+  font-family: inherit;
+  resize: none;
+  transition: all 0.3s ease;
+}
+
+.feedback-form input::placeholder,
+.feedback-form textarea::placeholder {
+  color: #ccc;
+}
+
+/* Focus glow effect */
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  outline: none;
+  border: 1px solid #1e90ff;
+  box-shadow: 0 0 10px rgba(30, 144, 255, 0.7);
+}
+
+/* Textarea specific */
+.feedback-form textarea {
+  min-height: 100px; /* keep original */
+}
+
+/* ------------------ SUBMIT BUTTON ------------------ */
+.feedback-form button {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    box-shadow: 0 6px 20px rgba(255, 65, 108, 0.4);
+
+  color: #fff;
+  border: none;
+  padding: 15px; /* keep original */
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.feedback-form button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 65, 108, 0.5);
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 720px) {
+  .feedback-form {
+    max-width: 100%; /* keep original responsiveness */
+    padding: 30px 20px;
+    gap: 15px;
+  }
+
+  .feedback-form h2 {
+    font-size: 1.8rem;
+  }
+
+  .feedback-form input,
+  .feedback-form textarea {
+    font-size: 15px;
+    padding: 15px;
+  }
+
+  .feedback-form button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}

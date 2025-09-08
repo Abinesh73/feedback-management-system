@@ -1,0 +1,200 @@
+/* Center section content */
+/* Center section content */
+.feedback-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #e6f0ff; /* ✅ Light blue background ONLY for feedback section */
+  min-height: 100vh;
+    padding: 8rem 20px 20px;; 
+
+}
+
+
+/* Search box */
+.search-input {
+  width: 100%;
+  max-width: 600px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background: #fff; /* ✅ keep search box white */
+}
+
+/* Feedback list */
+.feedback-list {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feedback-item {
+  background: #fff; /* ✅ keep feedback cards white */
+  padding: 20px;
+  border-radius: 10px;
+  color: #333;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive for mobile */
+@media (max-width: 720px) {
+  .search-input,
+  .feedback-list {
+    max-width: 90%;
+  }
+}
+/* Feedback action buttons */
+.feedback-actions button {
+  padding: 8px 14px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background-color: #f0f0f0; /* Default button bg */
+  color: #333; /* Default text color */
+}
+
+/* Like button styling */
+.feedback-actions button:nth-child(1) {
+  background-color: #d1e7dd; /* Light green */
+  color: #0f5132;
+}
+
+.feedback-actions button:nth-child(1):hover {
+  background-color: #badbcc;
+}
+
+/* Dislike button styling */
+.feedback-actions button:nth-child(2) {
+  background-color: #f8d7da; /* Light red */
+  color: #842029;
+}
+
+.feedback-actions button:nth-child(2):hover {
+  background-color: #f1b0b7;
+}
+
+/* Delete button styling (shown on long press / right click) */
+.feedback-actions button:nth-child(3) {
+  background-color: #dc3545; /* Bootstrap red */
+  color: #fff;
+}
+
+.feedback-actions button:nth-child(3):hover {
+  background-color: #b02a37;
+}
+
+/* Editable textarea */
+.feedback-item textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  min-height: 60px;
+  margin-bottom: 10px;
+}
+
+/* Optional: focus style for textarea */
+.feedback-item textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+/* Optional: change cursor for delete button on desktop */
+@media (min-width: 721px) {
+  .feedback-actions button:nth-child(3) {
+    cursor: pointer;
+  }
+}
+/* Modern editable textarea like Instagram comment */
+.feedback-item textarea {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 15px;
+  border: none;              /* No border */
+  border-radius: 20px;       /* Rounded pill shape */
+  background-color: #f0f2f5; /* Light gray background */
+  resize: none;              /* Disable resizing */
+  min-height: 50px;
+  transition: all 0.2s ease;
+  outline: none;             /* Remove outline */
+  color: #333;
+}
+
+/* Focus effect like Instagram input */
+.feedback-item textarea:focus {
+  background-color: #fff;                 /* Slightly lighter */
+  box-shadow: 0 0 0 2px #4a90e2;         /* Subtle focus ring */
+}
+
+/* Modern Like/Dislike buttons (rounded, hover effect) */
+.feedback-actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 50px;         /* Pill shape */
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Like button */
+.feedback-actions button.like {
+  background-color: #e0f7fa;
+  color: #00796b;
+}
+.feedback-actions button.like:hover {
+  background-color: #b2ebf2;
+  transform: scale(1.05);
+}
+
+/* Dislike button */
+.feedback-actions button.dislike {
+  background-color: #ffebee;
+  color: #c62828;
+}
+.feedback-actions button.dislike:hover {
+  background-color: #ffcdd2;
+  transform: scale(1.05);
+}
+
+/* Delete button */
+.feedback-actions button.delete {
+  background-color: #ef5350;
+  color: #fff;
+  font-weight: bold;
+}
+.feedback-actions button.delete:hover {
+  background-color: #d32f2f;
+  transform: scale(1.05);
+}
+
+/* Counter pop animation on click */
+.feedback-actions button span.counter {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.feedback-actions button:active span.counter {
+  transform: scale(1.3);
+}
+.edit-warning {
+  color: #d32f2f;       /* Red text for warning */
+  font-size: 13px;      /* Small font */
+  margin-top: 5px;      /* Slight spacing above */
+  font-weight: 500;     /* Medium weight */
+}
